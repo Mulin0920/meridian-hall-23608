@@ -1,0 +1,83 @@
+{
+  "name": "午线馆 / Meridian Hall",
+  "id": "HALL-23608",
+  "category": "Architecture. Exhibition space. Interior and furniture.",
+  "complexity": "expert",
+  "blender": "4.5.18 LTS",
+  "source": "Meridian.blend",
+  "creator": "Tally Desk AI with OpenAI Codex",
+  "sha256": "241fb36a45e8a0f31365a1c694842f63ed1bbcf4c8de84fdebc35e5bae30acde",
+  "still": true,
+  "images": {
+    "Entry": {
+      "camera": "VIEW_Entry",
+      "file": "preview/Entry.png",
+      "bytes": 3023027,
+      "size": [
+        1800,
+        1200
+      ],
+      "sha256": "fa454bb6bd54188fee7034509055fb7db655851018899bb0b2cba21ceb2f6b90"
+    },
+    "Bridge": {
+      "camera": "VIEW_Bridge",
+      "file": "preview/Bridge.png",
+      "bytes": 3062060,
+      "size": [
+        1800,
+        1200
+      ],
+      "sha256": "e470f6421039588f7f3ab593cd57e4b8eb5b6f2d308c83627adce17cfd156b61"
+    },
+    "Gallery": {
+      "camera": "VIEW_Gallery",
+      "file": "preview/Gallery.png",
+      "bytes": 2230804,
+      "size": [
+        1800,
+        1200
+      ],
+      "sha256": "28ed12d0a5edd0f7854521aef71aacd622f4aa150a49552a55269c4e95472589"
+    },
+    "Skylight": {
+      "camera": "VIEW_Skylight",
+      "file": "preview/Skylight.png",
+      "bytes": 3431502,
+      "size": [
+        1800,
+        1200
+      ],
+      "sha256": "d4059d571b54e9960a614f1fa19d1a710668d9dd14624c28d45cfdaea8096e96"
+    },
+    "Plan": {
+      "camera": "VIEW_Plan",
+      "file": "preview/Plan.png",
+      "bytes": 2290052,
+      "size": [
+        1800,
+        1200
+      ],
+      "sha256": "c76ae4a5ef77b3c44cdce6ba408fc5ed4d7b95411e3edf378c5323480c217243"
+    }
+  },
+  "dimensions_m": {
+    "ground_slab": [
+      23.28,
+      19.34
+    ],
+    "mezzanine": 3.84,
+    "louvre_pivot_height": 8.46
+  },
+  "resources": {
+    "armatures": 0,
+    "animation": false,
+    "simulations": false,
+    "external_assets": [],
+    "geometry_nodes": 1,
+    "arrays": 39
+  },
+  "tasks": "EXERCISE.md",
+  "permission": "ORIGIN.md",
+  "procedural_tests": "proof/read_scene.py",
+  "inspection": "proof/evaluation.json"
+}

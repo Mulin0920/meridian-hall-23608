@@ -1,0 +1,205 @@
+{
+  "sha256": "241fb36a45e8a0f31365a1c694842f63ed1bbcf4c8de84fdebc35e5bae30acde",
+  "blender": "4.5.18 LTS",
+  "objects": 1525,
+  "collections": 13,
+  "meshes": 1464,
+  "nodes": 15,
+  "links": 21,
+  "active_materials": 39,
+  "active_lights": 12,
+  "modifiers": {
+    "BEVEL": 1007,
+    "WEIGHTED_NORMAL": 844,
+    "ARRAY": 39,
+    "NODES": 1,
+    "SOLIDIFY": 139
+  },
+  "gimbals": [
+    "RING_01",
+    "RING_02",
+    "RING_03",
+    "RING_04",
+    "RING_05"
+  ],
+  "cameras": [
+    "VIEW_Bridge",
+    "VIEW_Entry",
+    "VIEW_Gallery",
+    "VIEW_Plan",
+    "VIEW_Skylight"
+  ],
+  "station_origins": [
+    [
+      -4.71999979019165,
+      -3.436000108718872,
+      0.0
+    ],
+    [
+      4.71999979019165,
+      -3.436000108718872,
+      0.0
+    ],
+    [
+      -4.71999979019165,
+      2.4140000343322754,
+      0.0
+    ],
+    [
+      4.71999979019165,
+      2.4140000343322754,
+      0.0
+    ]
+  ],
+  "asset_paths": 0,
+  "actions": 0,
+  "simulation": 0,
+  "armatures": 0,
+  "load_scripts": false,
+  "stairs": {
+    "W": {
+      "steps": 24,
+      "first_center_top_m": [
+        -8.979999542236328,
+        -0.890999972820282,
+        0.1600000075995922
+      ],
+      "last_center_top_m": [
+        -8.979999542236328,
+        5.549001514911652,
+        3.8400006145238876
+      ],
+      "dist_to_landing_m": -5.066394805908203e-07,
+      "run_per_tread_m": 0.28000006468399713,
+      "rise_per_tread_m": 0.16000002638801283
+    },
+    "E": {
+      "steps": 24,
+      "first_center_top_m": [
+        8.979999542236328,
+        -0.890999972820282,
+        0.1600000075995922
+      ],
+      "last_center_top_m": [
+        8.979999542236328,
+        5.549001514911652,
+        3.8400006145238876
+      ],
+      "dist_to_landing_m": -5.066394805908203e-07,
+      "run_per_tread_m": 0.28000006468399713,
+      "rise_per_tread_m": 0.16000002638801283
+    }
+  },
+  "baffle_series": [
+    {
+      "state": "as_delivered",
+      "inputs": {
+        "Count": 31,
+        "Angle deg": 18.0,
+        "Axis span m": 10.5600004196167,
+        "Chord m": 0.11599999666213989,
+        "Depth m": 0.3160000145435333,
+        "Length m": 15.84000015258789
+      },
+      "connected_mesh_parts": 31,
+      "pitch_m": 0.3520000139872233,
+      "outer_axes": [
+        -5.280000686645508,
+        5.280000686645508
+      ],
+      "minimum_open_m": 0.14853572845458984,
+      "min_angle_deg": 17.999917992684214,
+      "max_angle_deg": 18.00004626863895,
+      "angle_error_deg": 8.200731578611453e-05,
+      "max_width_m": 0.20346391201019287,
+      "mesh_sha": "e7afff754cde2a8a827748fead235a32ccbfed1f871ce1b91c8342e56c0617e4"
+    },
+    {
+      "state": "alternate",
+      "inputs": {
+        "Count": 25,
+        "Angle deg": -26.0,
+        "Axis span m": 10.5600004196167,
+        "Chord m": 0.11599999666213989,
+        "Depth m": 0.3160000145435333,
+        "Length m": 15.84000015258789
+      },
+      "connected_mesh_parts": 25,
+      "pitch_m": 0.4400000174840291,
+      "outer_axes": [
+        -5.280000448226929,
+        5.280000448226929
+      ],
+      "minimum_open_m": 0.20264625549316406,
+      "min_angle_deg": -26.000102296042424,
+      "max_angle_deg": -25.999882917479837,
+      "angle_error_deg": 0.00011708252016262577,
+      "max_width_m": 0.23735332489013672,
+      "mesh_sha": "1cacec22b8a388947512e196e6a7d52bb4ec145ab73f51b0e7eb1efd7a97201e"
+    },
+    {
+      "state": "restored",
+      "inputs": {
+        "Count": 31,
+        "Angle deg": 18.0,
+        "Axis span m": 10.5600004196167,
+        "Chord m": 0.11599999666213989,
+        "Depth m": 0.3160000145435333,
+        "Length m": 15.84000015258789
+      },
+      "connected_mesh_parts": 31,
+      "pitch_m": 0.3520000139872233,
+      "outer_axes": [
+        -5.280000686645508,
+        5.280000686645508
+      ],
+      "minimum_open_m": 0.14853572845458984,
+      "min_angle_deg": 17.999917992684214,
+      "max_angle_deg": 18.00004626863895,
+      "angle_error_deg": 8.200731578611453e-05,
+      "max_width_m": 0.20346391201019287,
+      "mesh_sha": "e7afff754cde2a8a827748fead235a32ccbfed1f871ce1b91c8342e56c0617e4"
+    }
+  ],
+  "telescope": [
+    {
+      "optical_axis_deg": 16.84495791765083,
+      "objective_center": [
+        0.5112378597259519,
+        0.13698542118072507,
+        2.0062499046325692
+      ],
+      "lowest_m": 1.6370750520035728,
+      "highest_m": 2.131312753198886,
+      "to_glass_ceiling_m": 0.30968724680111404,
+      "conservative_x_m": 0.18145116337677558,
+      "conservative_y_m": 0.380305435565618
+    },
+    {
+      "optical_axis_deg": 32.000000166711786,
+      "objective_center": [
+        0.4529910683631895,
+        0.12137842178344722,
+        2.139045238494875
+      ],
+      "lowest_m": 1.518225214411065,
+      "highest_m": 2.2476053563337466,
+      "to_glass_ceiling_m": 0.19339464366625325,
+      "conservative_x_m": 0.2176875195789072,
+      "conservative_y_m": 0.3945035195666366
+    },
+    {
+      "optical_axis_deg": 16.84495791765083,
+      "objective_center": [
+        0.5112378597259519,
+        0.13698542118072507,
+        2.0062499046325692
+      ],
+      "lowest_m": 1.6370750520035728,
+      "highest_m": 2.131312753198886,
+      "to_glass_ceiling_m": 0.30968724680111404,
+      "conservative_x_m": 0.18145116337677558,
+      "conservative_y_m": 0.380305435565618
+    }
+  ]
+}
